@@ -32,7 +32,7 @@ Print `Weird` if the number is weird.  Otherwise, print `Not Weird`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T09:46:43.347Z  
+**Submitted:** 2026-12-12T09:47:28.341Z  
 
 ```py
 #!/bin/python3
